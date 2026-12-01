@@ -2,7 +2,7 @@
 
 **Voice of the People in the AI Age**
 
-A nonprofit, reader-supported publication explaining what the AI news deluge means for everyday people — and how to advocate for yourself in representation, policy, and at work.
+An independent, reader-supported publication explaining what the AI news deluge means for everyday people — and how to advocate for yourself in representation, policy, and at work.
 
 ## Site structure
 

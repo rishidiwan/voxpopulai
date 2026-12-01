@@ -1,6 +1,6 @@
 # VoxPopulAI
 
-> VoxPopulAI is an independent, nonpartisan, reader-supported nonprofit that explains AI news and US AI policy in plain language for voters, and helps them contact their elected representatives. It takes no AI corporate funding and runs no ads. Every factual claim links to a source; bill statuses carry the date they were checked.
+> VoxPopulAI is an independent, nonpartisan, reader-supported publication that explains AI news and US AI policy in plain language for voters, and helps them contact their elected representatives. It takes no AI corporate funding and runs no ads. Every factual claim links to a source; bill statuses carry the date they were checked.
 
 ## Key pages
 
