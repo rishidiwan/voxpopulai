@@ -3,10 +3,64 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="VoxPopulAI — AI news explained in plain language. What the AI deluge means for your work, your rights, and your voice.">
-  <title>VoxPopulAI — Voice of the People in the AI Age</title>
+  <title>VoxPopulAI: AI news, AI policy and your voice</title>
+  <meta name="description" content="Plain-language AI news and a sourced tracker of US AI laws, with tools to contact your elected representatives. Independent, nonpartisan, no AI corporate funding.">
+  <link rel="canonical" href="https://voxpopulai.org/">
+  <meta property="og:site_name" content="VoxPopulAI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VoxPopulAI: AI news, AI policy and your voice">
+  <meta property="og:description" content="Plain-language AI news and a sourced tracker of US AI laws, with tools to contact your elected representatives. Independent, nonpartisan, no AI corporate funding.">
+  <meta property="og:url" content="https://voxpopulai.org/">
+  <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="assets/css/styles.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%230F1923'/><text y='24' x='4' font-size='18' fill='%23EF9F27' font-family='sans-serif'>AI</text></svg>">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "NewsMediaOrganization",
+   "@id": "https://voxpopulai.org/#org",
+   "name": "VoxPopulAI",
+   "alternateName": "Vox PopulAI",
+   "url": "https://voxpopulai.org/",
+   "description": "Independent, nonpartisan publication explaining AI news and AI policy in plain language for US voters, with tools to contact elected representatives.",
+   "publishingPrinciples": "https://voxpopulai.org/editorial-policy",
+   "correctionsPolicy": "https://voxpopulai.org/corrections",
+   "ethicsPolicy": "https://voxpopulai.org/editorial-policy",
+   "verificationFactCheckingPolicy": "https://voxpopulai.org/how-we-source",
+   "actionableFeedbackPolicy": "https://voxpopulai.org/contact",
+   "masthead": "https://voxpopulai.org/about",
+   "foundingDate": "2026",
+   "areaServed": "US",
+   "founder": {
+    "@type": "Person",
+    "name": "Rishi Diwan"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://voxpopulai.org/#website",
+   "url": "https://voxpopulai.org/",
+   "name": "VoxPopulAI",
+   "publisher": {
+    "@id": "https://voxpopulai.org/#org"
+   },
+   "inLanguage": "en-US"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://voxpopulai.org/#webpage",
+   "url": "https://voxpopulai.org/",
+   "name": "VoxPopulAI",
+   "isPartOf": {
+    "@id": "https://voxpopulai.org/#website"
+   },
+   "dateModified": "2026-12-01"
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -17,15 +71,14 @@
   </a>
   <ul class="nav__links" role="list">
     <li><a href="brief.html">The Brief</a></li>
-    <li><a href="#understand">Understand</a></li>
-    <li><a href="#impact">Your Impact</a></li>
-    <li><a href="take-action.html">Take Action</a></li>
     <li><a href="policy-watch.html">Policy Watch</a></li>
-    <li><a href="#community">Community</a></li>
+    <li><a href="take-action.html">Take Action</a></li>
+    <li><a href="faq.html">AI Policy FAQ</a></li>
     <li><a href="student-ai-guide.html">For Students</a></li>
+    <li><a href="about.html">About</a></li>
   </ul>
   <div class="nav__right">
-    <button class="btn--donate" data-donate-open aria-label="Donate to VoxPopulAI">Donate</button>
+    <button class="btn--donate" data-donate-open aria-label="Support VoxPopulAI">Donate</button>
     <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -34,274 +87,146 @@
 
 <div class="nav__mobile-menu" role="navigation" aria-label="Mobile navigation">
   <a href="brief.html">The Brief</a>
-  <a href="#understand">Understand</a>
-  <a href="#impact">Your Impact</a>
-  <a href="take-action.html">Take Action</a>
   <a href="policy-watch.html">Policy Watch</a>
-  <a href="#community">Community</a>
+  <a href="take-action.html">Take Action</a>
+  <a href="faq.html">AI Policy FAQ</a>
   <a href="student-ai-guide.html">For Students</a>
-  <a href="#" class="donate-link" data-donate-open>Donate — $1 · $3 · $5</a>
+  <a href="about.html">About</a>
+  <a href="#" class="donate-link" data-donate-open>Donate</a>
 </div>
 
 <!-- ── Donate Modal ── -->
-<div id="donate-overlay" class="donate-overlay" role="dialog" aria-modal="true" aria-label="Donate to VoxPopulAI">
+<div id="donate-overlay" class="donate-overlay" role="dialog" aria-modal="true" aria-label="Support VoxPopulAI">
   <div class="donate-modal">
     <div id="donate-form-content">
       <div class="donate-modal__header">
         <div>
           <div class="donate-modal__title">Support VoxPopulAI</div>
-          <div class="donate-modal__subtitle">Independent AI journalism.<br>No corporate funders. No ads. Just you.</div>
+          <div class="donate-modal__subtitle">Independent AI journalism.<br>No corporate AI funders. No ads.</div>
         </div>
-        <button class="donate-modal__close" data-donate-close aria-label="Close donate dialog">×</button>
+        <button class="donate-modal__close" data-donate-close aria-label="Close dialog">×</button>
       </div>
-      <div class="donate-freq">
-        <button class="donate-freq__btn" data-freq="once">One time</button>
-        <button class="donate-freq__btn" data-freq="monthly">Monthly</button>
-      </div>
-      <div class="donate-amounts">
-        <button class="donate-amt" data-amount="1">$1</button>
-        <button class="donate-amt" data-amount="3">$3</button>
-        <button class="donate-amt" data-amount="5">$5</button>
-      </div>
-      <div class="donate-custom">
-        <span class="donate-custom__prefix">$</span>
-        <input id="donate-custom-input" type="number" min="1" placeholder="Other amount" aria-label="Custom donation amount">
-      </div>
-      <div class="donate-impact" id="donate-impact-msg">$3 covers one day of The Brief for 12 readers.</div>
-      <button class="donate-confirm" id="donate-confirm">Donate $3 →</button>
-      <div class="donate-legal">VoxPopulAI is a 501(c)(3) nonprofit. Your contribution is tax-deductible. Processed securely via Stripe.</div>
-    </div>
-    <div id="donate-thanks" class="donate-thanks" style="display:none">
-      <div class="donate-thanks__icon">✓</div>
-      <div class="donate-thanks__title">Thank you.</div>
-      <div class="donate-thanks__msg">Your support keeps VoxPopulAI independent and free for everyone. A receipt is on its way to your email.</div>
-      <button class="btn btn--amber btn--full" data-donate-close>Back to VoxPopulAI</button>
+      <p style="font-size:14px;line-height:1.7;color:var(--color-text);margin:8px 0 16px">Online giving is not open yet. Join the daily Brief and we will tell you the day it opens.</p>
+      <a href="#newsletter" class="btn btn--amber btn--full" data-donate-close>Get the Brief →</a>
+      <div class="donate-legal" style="margin-top:12px">Questions about supporting our work? <a href="contact.html" style="text-decoration:underline">Contact us</a>.</div>
     </div>
   </div>
 </div>
 
-<!-- ── Hero ── -->
 <header class="hero" role="banner">
   <div class="container">
-    <div class="hero__logo" aria-label="Vox PopulAI">
-      VOX POPUL<span class="hero__logo-ai">AI</span>
-    </div>
-    <h1 class="hero__headline">AI is reshaping everything. Here's what it means for you.</h1>
-    <p class="hero__sub">Plain-language explainers, policy tracking, and advocacy tools — so you can understand and shape the AI age.</p>
+    <div class="hero__logo" aria-hidden="true">VOX POPUL<span class="hero__logo-ai">AI</span></div>
+    <h1 class="hero__headline">AI is reshaping everything. Here's what it means for you, and how to have a say.</h1>
+    <p class="hero__sub">Plain-language AI news, a sourced tracker of AI laws, and tools to contact your elected representatives.</p>
     <div class="hero__actions">
-      <a href="brief.html" class="btn btn--amber">Read today's brief</a>
-      <a href="#newsletter" class="btn btn--outline">Get the daily email</a>
+      <a href="brief.html" class="btn btn--amber">Read the latest Brief</a>
+      <a href="take-action.html" class="btn btn--outline">Contact your representatives</a>
     </div>
-    <p class="hero__footnote">
-      VoxPopulAI is a reader-supported nonprofit. No corporate AI funders. No ads.
-      If this work matters to you, <a href="#" data-donate-open>consider a small donation →</a>
-    </p>
+    <p class="hero__footnote">VoxPopulAI is independent, nonpartisan and reader-supported. No AI corporate funding. No ads.</p>
   </div>
 </header>
 
-<!-- ── Metrics Strip ── -->
-<section class="metrics" aria-label="AI impact statistics">
+<section class="metrics" aria-label="AI by the numbers">
   <div class="container">
-    <p class="metrics__label">Why this matters — the scale of AI's impact</p>
+    <p class="metrics__label">Why this matters</p>
     <div class="metrics__grid">
-      <div class="metric">
-        <div class="metric__number">300M</div>
-        <div class="metric__desc">jobs globally could be disrupted or displaced by AI</div>
-        <div class="metric__source">Goldman Sachs, 2023</div>
-      </div>
-      <div class="metric">
-        <div class="metric__number">19%</div>
-        <div class="metric__desc">of US workers are in jobs highly exposed to AI automation</div>
-        <div class="metric__source">Pew Research, 2023</div>
-      </div>
-      <div class="metric">
-        <div class="metric__number">60%</div>
-        <div class="metric__desc">of jobs have significant tasks that AI tools can already perform</div>
-        <div class="metric__source">McKinsey Global Institute, 2023</div>
-      </div>
-      <div class="metric">
-        <div class="metric__number">700+</div>
-        <div class="metric__desc">AI-related bills introduced across US federal and state legislatures</div>
-        <div class="metric__source">NCSL / Congress.gov, 2024</div>
-      </div>
+      <div class="metric"><div class="metric__number">300M</div><div class="metric__desc">full-time jobs worldwide could be exposed to automation by generative AI</div><div class="metric__source"><a href="https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent" rel="noopener" target="_blank">Goldman Sachs, 2023</a></div></div>
+      <div class="metric"><div class="metric__number">19%</div><div class="metric__desc">of US workers were in jobs most exposed to AI</div><div class="metric__source"><a href="https://www.pewresearch.org/social-trends/2023/07/26/which-u-s-workers-are-more-exposed-to-ai-on-their-jobs/" rel="noopener" target="_blank">Pew Research Center, 2023</a></div></div>
+      <div class="metric"><div class="metric__number">3</div><div class="metric__desc">states have safety laws for the most powerful AI models: California, New York, Illinois</div><div class="metric__source"><a href="policy-watch.html#state">VoxPopulAI Policy Watch</a></div></div>
+      <div class="metric"><div class="metric__number">0</div><div class="metric__desc">comprehensive federal AI laws passed by Congress</div><div class="metric__source"><a href="faq.html#federal-ai-law">AI Policy FAQ</a></div></div>
     </div>
   </div>
 </section>
 
-<!-- ── Today's Brief ── -->
-<section class="section section--surface" id="brief" aria-label="Today's brief">
+<section class="section section--surface" id="brief" aria-label="Latest brief">
   <div class="container">
     <div class="section__header">
-      <h2 class="section__title">Today's brief <span style="font-size:14px;font-weight:400;color:var(--color-text-faint);font-family:var(--font-sans)">— May 20, 2026</span></h2>
-      <span class="section__meta">4 stories · 7 min</span>
+      <h2 class="section__title">The latest Brief <span style="font-size:14px;font-weight:400;color:var(--color-text-faint);font-family:var(--font-sans)">· Tuesday, December 1, 2026</span></h2>
+      <a href="brief.html" class="section__link">Read the full Brief →</a>
     </div>
-
-    <!-- ── Featured: SB 315 + Student Guide side by side ── -->
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px" class="featured-pair">
-
-      <!-- Left: Illinois SB 315 -->
-      <article aria-label="Illinois SB 315 hero article" style="border-left:4px solid var(--color-amber);background:var(--color-dark);color:#fff;border-radius:var(--radius-md);padding:24px;display:flex;flex-direction:column">
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
-          <span class="badge badge--amber">Featured · Policy</span>
-          <span style="font-size:11px;color:rgba(255,255,255,0.4)">4 min · Illinois</span>
-        </div>
-        <h3 style="font-family:var(--font-serif);font-size:18px;font-weight:700;color:#fff;line-height:1.35;margin-bottom:12px;flex:1">
-          <a href="https://capitolnewsillinois.com/news/senate-democrats-introduce-bills-to-regulate-artificial-intelligence/" target="_blank" rel="noopener" style="color:#fff;text-decoration:none;border-bottom:1px solid rgba(239,159,39,0.5)">Illinois SB 315 would force big AI companies to open their safety playbooks — and answer for failures within 24 hours</a>
-        </h3>
-        <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:12px">Illinois Senate Democrats introduced SB 315, requiring AI companies with over $500M revenue to publish safety frameworks, conduct annual audits, and report critical incidents within 72 hours. Bipartisan support. Session ends May 31.</p>
-        <p style="font-size:12px;font-weight:600;color:var(--color-amber);margin-bottom:16px">What this means for you: You could gain the right to know when an AI system affecting your job, healthcare, or finances has failed.</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto">
-          <a href="https://capitolnewsillinois.com/news/senate-democrats-introduce-bills-to-regulate-artificial-intelligence/" target="_blank" rel="noopener" class="btn btn--amber" style="font-size:12px;padding:7px 14px">Read coverage →</a>
-          <a href="policy-watch.html" class="btn btn--outline" style="font-size:12px;padding:7px 14px;border-color:rgba(255,255,255,0.3);color:#fff">Track the bill →</a>
-        </div>
-      </article>
-
-      <!-- Right: Student AI Guide -->
-      <article aria-label="Student AI guide feature" style="border-left:4px solid var(--color-amber);background:var(--color-dark);color:#fff;border-radius:var(--radius-md);padding:24px;display:flex;flex-direction:column">
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px">
-          <span class="badge badge--amber">New · Guide</span>
-          <span style="font-size:11px;color:rgba(255,255,255,0.4)">15 min · Students</span>
-        </div>
-        <h3 style="font-family:var(--font-serif);font-size:18px;font-weight:700;color:#fff;line-height:1.35;margin-bottom:12px;flex:1">
-          <a href="student-ai-guide.html" style="color:#fff;text-decoration:none;border-bottom:1px solid rgba(239,159,39,0.5)">Your AI Starter Guide — from first chat to future-ready</a>
-        </h3>
-        <p style="font-size:13px;color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:12px">AI is reshaping every career — medicine, law, tech, art, business. This guide walks you through how to use it well, understand its true environmental cost, and build skills that will matter in 5–10 years.</p>
-        <p style="font-size:12px;font-weight:600;color:var(--color-amber);margin-bottom:16px">What's inside: Chat vs. search · context windows · AI's carbon &amp; water footprint · career outlooks · 30-day on-ramp.</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto">
-          <a href="student-ai-guide.html" class="btn btn--amber" style="font-size:12px;padding:7px 14px">Read the guide →</a>
-          <a href="student-ai-guide.html#careers" class="btn btn--outline" style="font-size:12px;padding:7px 14px;border-color:rgba(255,255,255,0.3);color:#fff">Career outlooks →</a>
-        </div>
-      </article>
-
-    </div>
-
-    <style>
-      @media (max-width: 640px) {
-        .featured-pair { grid-template-columns: 1fr !important; }
-      }
-    </style>
-
-    <article class="card mb-8" aria-label="AI hiring story">
-      <div class="card__meta">
-        <span class="badge badge--amber">At work</span>
-        <span class="card__read-time">2 min</span>
-      </div>
-      <h3 class="card__headline"><a href="article.html">AI hiring tools are quietly rejecting your resume before a human ever sees it</a></h3>
-      <p class="card__means">What this means: You may have the right to request a human review — here's exactly how to ask.</p>
+    <article aria-label="Featured story" style="border-left:4px solid var(--color-amber);background:var(--color-dark);color:#fff;border-radius:var(--radius-md);padding:24px;margin-bottom:20px">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px"><span class="badge badge--amber">Featured · Policy</span><span style="font-size:11px;color:rgba(255,255,255,0.5)">Illinois</span></div>
+      <h3 style="font-family:var(--font-serif);font-size:20px;font-weight:700;line-height:1.35;margin-bottom:12px"><a href="brief.html#illinois-sb315" style="color:#fff">Illinois's AI safety law starts January 1: the biggest AI developers must report serious failures within 72 hours</a></h3>
+      <p style="font-size:14px;color:rgba(255,255,255,0.75);line-height:1.7;margin-bottom:12px">Gov. JB Pritzker signed the Artificial Intelligence Safety Measures Act (SB 315) on July 6, 2026. It applies to developers of the most powerful AI models with more than $500 million in yearly revenue. Starting January 1, 2027, they must file disclosure statements with the state. Starting January 1, 2028, they must publish safety frameworks and pass annual independent audits. Critical safety incidents must be reported within 72 hours, or within 24 hours when someone's life is at imminent risk. Violations can cost $1 million, or $3 million for repeat offenses. Anthropic publicly supported the bill.</p>
+      <p style="font-size:13px;font-weight:600;color:var(--color-amber)">What this means for you: Illinois is the first state to require outside auditors to check the largest AI companies' safety claims. If Congress overrides state AI laws, this is the kind of protection that could disappear.</p>
     </article>
-
-    <article class="card mb-8" aria-label="EU AI Act story">
-      <div class="card__meta">
-        <span class="badge badge--teal">Policy</span>
-        <span class="card__read-time">3 min</span>
-      </div>
-      <h3 class="card__headline"><a href="article.html">The EU AI Act is fully in force — and state legislators across the US are taking notes</a></h3>
-      <p class="card__means">What this means: Illinois, New York, and Colorado are leading a wave of state-level AI rights bills modeled on EU standards.</p>
+    <article class="card mb-8">
+      <div class="card__meta"><span class="badge badge--teal">Policy</span><span class="card__read-time">New York</span></div>
+      <h3 class="card__headline"><a href="brief.html#new-york-raise">New York's RAISE Act also takes effect January 1</a></h3>
+      <p class="card__means">What this means: Together, California, New York and Illinois are setting a de facto national floor for AI safety transparency while Congress has not acted.</p>
     </article>
-
-    <article class="card" aria-label="Workplace AI monitoring story">
-      <div class="card__meta">
-        <span class="badge badge--purple">Your data</span>
-        <span class="card__read-time">2 min</span>
-      </div>
-      <h3 class="card__headline"><a href="article.html">New workplace AI tools let employers see how you use AI at your desk</a></h3>
-      <p class="card__means">What this means: Learn what your employer can see — and what's still protected under current law.</p>
+    <article class="card mb-8">
+      <div class="card__meta"><span class="badge badge--blue">Federal</span><span class="card__read-time">Washington, D.C.</span></div>
+      <h3 class="card__headline"><a href="brief.html#governors-preemption">Governors ask Congress for one AI rulebook that leaves state laws standing</a></h3>
+      <p class="card__means">What this means: Whether Congress overrides state AI laws is the biggest AI decision your members of Congress may vote on. Bills not passed by January 3 expire with this Congress, so the fight will likely restart in the new one.</p>
     </article>
-
+    <article class="card mb-8">
+      <div class="card__meta"><span class="badge badge--purple">Your rights</span><span class="card__read-time">Colorado</span></div>
+      <h3 class="card__headline"><a href="brief.html#colorado-paused">Colorado rewrote its AI law, but a court has it on hold</a></h3>
+      <p class="card__means">What this means: If you live in Colorado, these rights are written into law but cannot be enforced until the court case is resolved.</p>
+    </article>
+    <article class="card mb-8">
+      <div class="card__meta"><span class="badge badge--teal">Global</span><span class="card__read-time">European Union</span></div>
+      <h3 class="card__headline"><a href="brief.html#eu-delay">Europe delays its toughest AI rules to late 2027</a></h3>
+      <p class="card__means">What this means: US companies selling in Europe get more time, and so do the European standards US advocates often point to as a model.</p>
+    </article>
     <div class="action-bar" role="complementary" aria-label="Today's action">
       <span class="action-bar__label">Action today</span>
       <div class="action-bar__divider"></div>
-      <span class="action-bar__text">Illinois residents: Contact your senator to support SB 315 before session ends</span>
-      <a href="take-action.html" class="action-bar__cta">Use our template →</a>
+      <span class="action-bar__text">Ask your members of Congress whether they would vote to override state AI safety laws</span>
+      <a href="take-action.html#preemption" class="action-bar__cta">Use our script →</a>
     </div>
   </div>
 </section>
 
-<!-- ── What You'll Find Here ── -->
-<section class="section section--white" id="understand" aria-label="Site pillars">
+<section class="section section--white" id="understand" aria-label="What you'll find here">
   <div class="container">
     <h2 class="section__title mb-16">What you'll find here</h2>
     <div class="pillars">
-      <div class="pillar">
-        <div class="pillar__bar"></div>
-        <h3 class="pillar__title">Understand</h3>
-        <p class="pillar__desc">AI news translated out of jargon — what happened, why it matters, and who's affected. Every story in plain language.</p>
-      </div>
-      <div class="pillar" id="impact">
-        <div class="pillar__bar"></div>
-        <h3 class="pillar__title">Your impact</h3>
-        <p class="pillar__desc">How AI changes your work, your data, your rights, and your daily life — tailored to your industry and location.</p>
-      </div>
-      <div class="pillar">
-        <div class="pillar__bar"></div>
-        <h3 class="pillar__title">Take action</h3>
-        <p class="pillar__desc">Contact your representatives, join coalitions, and use our advocacy templates to make your voice heard in the AI age.</p>
-      </div>
+      <div class="pillar"><div class="pillar__bar"></div><h3 class="pillar__title"><a href="faq.html">Understand</a></h3><p class="pillar__desc">AI news and AI law translated out of jargon. Start with our <a href="faq.html" style="text-decoration:underline">AI Policy FAQ</a>.</p></div>
+      <div class="pillar" id="impact"><div class="pillar__bar"></div><h3 class="pillar__title"><a href="ai-hiring-screening.html">Your rights</a></h3><p class="pillar__desc">What AI changes at work, with your data and in decisions about you. Read <a href="ai-hiring-screening.html" style="text-decoration:underline">AI hiring and your rights</a>.</p></div>
+      <div class="pillar"><div class="pillar__bar"></div><h3 class="pillar__title"><a href="take-action.html">Take action</a></h3><p class="pillar__desc">Scripts and templates to tell your members of Congress and state legislators what you think.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ── Policy Watch Teaser ── -->
 <section class="section section--surface" aria-label="Policy watch preview">
   <div class="container">
     <div class="section__header">
       <h2 class="section__title">Policy watch</h2>
-      <a href="policy-watch.html" class="section__link">View all 15 tracked bills →</a>
+      <a href="policy-watch.html" class="section__link">See all 23 tracked laws and bills →</a>
     </div>
     <div class="card mb-8">
-      <div class="card__meta">
-        <span class="badge badge--amber">🔥 New · Illinois</span>
-        <span class="card__read-time">Spring session — ends May 31</span>
-      </div>
-      <h3 class="card__headline"><a href="https://capitolnewsillinois.com/news/senate-democrats-introduce-bills-to-regulate-artificial-intelligence/" target="_blank" rel="noopener">Illinois SB 315 — AI Safety & Transparency Act</a></h3>
-      <p class="card__means">Requires large AI developers (&gt;$500M revenue) to publish safety frameworks, conduct annual third-party audits, and report critical incidents within 24–72 hours. Passed committee with bipartisan support. Session ends May 31.</p>
+      <div class="card__meta"><span class="badge badge--amber">Debate ongoing</span><span class="card__read-time">Congress</span></div>
+      <h3 class="card__headline"><a href="policy-watch.html#preemption">The fight over overriding state AI laws</a></h3>
     </div>
     <div class="card mb-8">
-      <div class="card__meta">
-        <span class="badge badge--teal">Active</span>
-        <span class="card__read-time">Federal · Senate committee</span>
-      </div>
-      <h3 class="card__headline">AI in Hiring Transparency Act</h3>
-      <p class="card__means">Would require employers to disclose AI use in hiring decisions and give applicants the right to request human review. Co-sponsors needed.</p>
+      <div class="card__meta"><span class="badge badge--amber">Signed, enforcement paused</span><span class="card__read-time">Colorado</span></div>
+      <h3 class="card__headline"><a href="policy-watch.html#co-sb189">SB 26-189 (replacing the Colorado AI Act, SB 24-205)</a></h3>
     </div>
-    <div class="card">
-      <div class="card__meta">
-        <span class="badge badge--blue">7 of 12 active</span>
-        <span class="card__read-time">EO tracker</span>
-      </div>
-      <h3 class="card__headline">Executive Order on AI Safety — implementation tracker</h3>
-      <p class="card__means">Requires safety testing of frontier AI models, watermarking of AI content, and sector-specific agency guidance.</p>
+    <div class="card mb-8">
+      <div class="card__meta"><span class="badge badge--teal">Signed, starts Jan. 1, 2027</span><span class="card__read-time">Illinois</span></div>
+      <h3 class="card__headline"><a href="policy-watch.html#il-sb315">SB 315: Artificial Intelligence Safety Measures Act</a></h3>
     </div>
   </div>
 </section>
 
-<!-- ── Community ── -->
-<section class="section section--white" id="community" aria-label="Community voices">
+<section class="section section--white" id="community" aria-label="Share your story">
   <div class="container">
-    <h2 class="section__title mb-8">Community voices</h2>
-    <p style="font-size:14px;color:var(--color-text-muted);margin-bottom:20px;line-height:1.7">Real experiences from workers, job seekers, and citizens navigating the AI age — reviewed, verified, and published to help others understand what AI looks like in real life.</p>
-    <div style="display:grid;grid-template-columns:1fr;gap:12px">
-      <blockquote style="background:var(--color-surface);border-radius:var(--radius-md);padding:18px;border-left:3px solid var(--color-amber);border-radius:0 var(--radius-md) var(--radius-md) 0">
-        <p style="font-family:var(--font-serif);font-size:14px;color:var(--color-text);line-height:1.7;margin-bottom:10px">"I applied to 40 jobs with the same qualifications. Only after I reformatted my resume to match what AI screeners look for did I start getting callbacks. Same experience, same skills — just different formatting."</p>
-        <footer style="font-size:11px;color:var(--color-text-faint)">— Healthcare worker, Ohio · <span class="badge badge--teal" style="font-size:9px">Community verified</span></footer>
-      </blockquote>
-      <blockquote style="background:var(--color-surface);border-radius:var(--radius-md);padding:18px;border-left:3px solid var(--color-amber);border-radius:0 var(--radius-md) var(--radius-md) 0">
-        <p style="font-family:var(--font-serif);font-size:14px;color:var(--color-text);line-height:1.7;margin-bottom:10px">"My employer deployed an AI tool that scores our customer calls in real time. It flags phrases and docks our performance metrics without any human review. We were never told."</p>
-        <footer style="font-size:11px;color:var(--color-text-faint)">— Call center representative, Texas · <span class="badge badge--teal" style="font-size:9px">Community verified</span></footer>
-      </blockquote>
-    </div>
-    <div style="margin-top:16px">
-      <a href="take-action.html#story" class="btn btn--ghost">Share your own experience →</a>
-    </div>
+    <h2 class="section__title mb-8">Has AI affected you?</h2>
+    <p style="font-size:14px;color:var(--color-text-muted);margin-bottom:16px;line-height:1.7">Real experiences from workers, job seekers and families help lawmakers understand what is at stake. Tell us yours; we publish only with your permission.</p>
+    <a href="take-action.html#story" class="btn btn--ghost">Share your story →</a>
   </div>
 </section>
 
 <!-- ── Newsletter ── -->
 <section class="newsletter" id="newsletter" aria-label="Newsletter signup">
   <div class="container">
-    <h2 class="newsletter__title">Get the Brief every morning</h2>
-    <p class="newsletter__sub">5 minutes. Plain language. What AI means for you — today.</p>
-    <form class="newsletter__form" action="#" method="post" aria-label="Email signup form">
+    <h2 class="newsletter__title">Get the Brief</h2>
+    <p class="newsletter__sub">5 minutes. Plain language. What AI means for you.</p>
+    <form class="newsletter__form" name="newsletter" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company" aria-label="Email signup form">
+      <input type="hidden" name="form-name" value="newsletter">
+      <p class="hidden-field"><label>Leave this empty: <input name="company" tabindex="-1" autocomplete="off"></label></p>
       <input class="newsletter__input" type="email" name="email" placeholder="your@email.com" required aria-label="Your email address">
       <button type="submit" class="btn btn--amber">Subscribe</button>
     </form>
@@ -310,9 +235,10 @@
 
 <!-- ── Footer ── -->
 <footer class="footer" role="contentinfo">
-  <span class="footer__note">voxpopulai.org — nonprofit · independent · no AI corporate funding</span>
+  <span class="footer__note">voxpopulai.org · independent · nonpartisan · no AI corporate funding</span>
   <nav class="footer__links" aria-label="Footer navigation">
     <a href="about.html">About</a>
+    <a href="faq.html">AI Policy FAQ</a>
     <a href="editorial-policy.html">Editorial policy</a>
     <a href="how-we-source.html">How we source</a>
     <a href="corrections.html">Corrections</a>

@@ -1,0 +1,19 @@
+# VoxPopulAI
+
+> VoxPopulAI is an independent, nonpartisan, reader-supported publication that explains AI news and US AI policy in plain language for voters, and helps them contact their elected representatives. It takes no AI corporate funding and runs no ads. Every factual claim links to a source; bill statuses carry the date they were checked.
+
+## Key pages
+
+- [AI Policy FAQ](https://voxpopulai.org/faq): direct, sourced answers to common questions about US AI law (federal law, state laws, preemption, hiring, human review).
+- [Policy Watch](https://voxpopulai.org/policy-watch): tracker of federal, state, local and global AI laws and bills, each with sources and a last-checked date.
+- [The Brief](https://voxpopulai.org/brief): the latest plain-language AI news digest.
+- [Take Action](https://voxpopulai.org/take-action): scripts and templates for contacting members of Congress and state legislators about AI.
+- [AI hiring and your rights](https://voxpopulai.org/ai-hiring-screening): what US law says about AI screening of job applications.
+- [Student AI Guide](https://voxpopulai.org/student-ai-guide): a practical AI guide for high school students.
+
+## Standards
+
+- [About](https://voxpopulai.org/about)
+- [Editorial policy](https://voxpopulai.org/editorial-policy)
+- [How we source](https://voxpopulai.org/how-we-source)
+- [Corrections](https://voxpopulai.org/corrections)

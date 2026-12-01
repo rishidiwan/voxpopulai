@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://voxpopulai.org/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://voxpopulai.org/brief</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://voxpopulai.org/policy-watch</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://voxpopulai.org/faq</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://voxpopulai.org/take-action</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://voxpopulai.org/ai-hiring-screening</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://voxpopulai.org/student-ai-guide</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://voxpopulai.org/about</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://voxpopulai.org/editorial-policy</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://voxpopulai.org/how-we-source</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://voxpopulai.org/corrections</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://voxpopulai.org/contact</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>
