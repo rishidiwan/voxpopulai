@@ -28,3 +28,14 @@
   from = "/take-action"
   to = "/take-action.html"
   status = 200
+
+# The hiring article moved to a descriptive URL (Dec 2026)
+[[redirects]]
+  from = "/article"
+  to = "/ai-hiring-screening"
+  status = 301
+
+[[redirects]]
+  from = "/article.html"
+  to = "/ai-hiring-screening"
+  status = 301

@@ -10,9 +10,14 @@ A nonprofit, reader-supported publication explaining what the AI news deluge mea
 voxpopulai/
 ├── index.html           Homepage
 ├── brief.html           The Brief — daily digest
-├── article.html         Article template (3-tier reading model)
-├── policy-watch.html    Policy Watch — global → local legislation tracker
-├── take-action.html     Take Action — advocacy toolkit
+├── ai-hiring-screening.html  Article: AI hiring and your rights (3-tier reading model; /article redirects here)
+├── policy-watch.html    Policy Watch — sourced tracker, federal → state → local → global
+├── take-action.html     Take Action — scripts, templates, story form
+├── faq.html             AI Policy FAQ (FAQPage schema)
+├── student-ai-guide.html  Student AI guide
+├── about.html, editorial-policy.html, how-we-source.html, corrections.html, contact.html  Trust pages
+├── thanks.html, 404.html  Form success page and not-found page
+├── robots.txt, sitemap.xml, llms.txt  Crawler and AI-assistant files
 ├── assets/
 │   ├── css/styles.css   Shared styles + responsive breakpoints
 │   └── js/main.js       Shared JS (nav, donate modal, cookie handling)
@@ -27,8 +32,16 @@ Pure HTML, CSS, and vanilla JavaScript — no build step, no framework, no depen
 - Fonts: [Inter](https://fonts.google.com/specimen/Inter) + [Lora](https://fonts.google.com/specimen/Lora) via Google Fonts
 - Deployment: Netlify
 - Analytics: to be configured
-- Newsletter: to be integrated (Mailchimp / ConvertKit)
-- Payments: Stripe (donate flow — to be wired to live account)
+- Forms: Netlify Forms (newsletter, contact, story). Enable form detection in Netlify: Site configuration → Forms.
+- Newsletter delivery: to be integrated (export from Netlify Forms, or connect Mailchimp / ConvertKit)
+- Payments: not live. The donate modal says giving is not open yet; wire Stripe before changing it.
+
+## AEO / SEO conventions
+
+- Every page has a canonical URL, Open Graph tags and JSON-LD (NewsMediaOrganization + page type).
+- Lead each page or entry with a short direct answer; use question-shaped headings where natural.
+- Every factual claim links to a source; bill statuses carry a "checked" date.
+- Add new pages to sitemap.xml and llms.txt, and log fixes on corrections.html.
 
 ## Running locally
 
