@@ -15,11 +15,6 @@
   status = 200
 
 [[redirects]]
-  from = "/article"
-  to = "/article.html"
-  status = 200
-
-[[redirects]]
   from = "/policy-watch"
   to = "/policy-watch.html"
   status = 200
